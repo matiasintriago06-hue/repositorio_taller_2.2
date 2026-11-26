@@ -97,3 +97,12 @@ body {
     border-radius: 12px;
     appearance: none;
 }
+
+.search__language i {
+    position: absolute;
+    top: 50%;
+    right: 18px;
+    transform: translateY(-50%);
+    font-size: 0.75rem;
+    pointer-events: none;
+}
