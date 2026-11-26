@@ -174,3 +174,11 @@ body {
 .translation__synonyms strong {
     margin-left: 10px;
 }
+
+.main__footer {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid #ececec;
+    color: #777;
+    font-size: 0.85rem;
+}
