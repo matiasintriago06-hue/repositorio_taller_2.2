@@ -182,3 +182,26 @@ body {
     color: #777;
     font-size: 0.85rem;
 }
+
+@media (max-width: 480px) {
+    .search__language {
+        width: 108px;
+    }
+
+    .search__language select {
+        padding-left: 12px;
+    }
+
+    .search__language i {
+        right: 12px;
+    }
+
+    .main__word h1 {
+        font-size: 2.4rem;
+    }
+
+    .word__play {
+        width: 52px;
+        height: 52px;
+    }
+}
