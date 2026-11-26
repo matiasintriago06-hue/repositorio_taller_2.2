@@ -159,3 +159,9 @@ body {
 .translation__list li + li {
     margin-top: 36px;
 }
+
+.translation__list li::marker,
+.translation__list strong,
+.translation__synonyms strong {
+    color: #2c63c9;
+}
