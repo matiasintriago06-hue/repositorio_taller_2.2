@@ -106,3 +106,16 @@ body {
     font-size: 0.75rem;
     pointer-events: none;
 }
+
+.main__word {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 47px;
+}
+
+.main__word h1 {
+    font-size: 3rem;
+    font-weight: 900;
+}
