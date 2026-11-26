@@ -165,3 +165,12 @@ body {
 .translation__synonyms strong {
     color: #2c63c9;
 }
+
+.translation__synonyms {
+    margin-top: 44px;
+    color: #666;
+}
+
+.translation__synonyms strong {
+    margin-left: 10px;
+}
