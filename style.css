@@ -67,3 +67,15 @@ body {
     font: inherit;
     font-weight: bold;
 }
+
+.search__box input {
+    flex: 1;
+    min-width: 0;
+    padding: 0 12px;
+    text-align: center;
+}
+
+.search__box input::placeholder {
+    color: #333;
+    opacity: 1;
+}
