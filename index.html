@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traductor</title>
+
+    <!-- Font Awesome está en la carpeta fontawesome-free-6.1.2-web junto a este archivo. -->
+    <link rel="stylesheet" href="./fontawesome-free-6.1.2-web/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="layout">
+        <main class="layout__main">
+            <header class="main__header">
+                <i class="fa-solid fa-language" aria-hidden="true"></i>
+                <span>Traductor</span>
+            </header>
+
+            <div class="main__search">
+                <div class="search__box">
+                    <input type="search" placeholder="Introduce una palabra" aria-label="Palabra">
+                    <button type="button" aria-label="Buscar">
+                        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    </button>
+                </div>
+
+                <div class="search__language">
+                    <select aria-label="Idioma">
+                        <option value="es">Español</option>
+                    </select>
+                    <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                </div>
+            </div>
+
+            <div class="main__word">
+                <h1>Ordenador</h1>
+                <button class="word__play" type="button" aria-label="Escuchar pronunciación">
+                    <i class="fa-solid fa-play" aria-hidden="true"></i>
+                </button>
+            </div>
+
+            <section class="main__translation">
+                <h2 class="translation__title">Traducción</h2>
+
+                <ul class="translation__list">
+                    <li>
+                        <strong>Ordenador:</strong> Máquina electrónica capaz de almacenar
+                        información y tratarla automáticamente mediante operaciones
+                        matemáticas y lógicas controladas por programas informáticos.
+                    </li>
+                    <li>
+                        <strong>Ordenador compatible:</strong> Ordenador capaz de ejecutar
+                        los mismos programas que otros ordenadores del mismo tipo.
+                    </li>
+                    <li>
+                        <strong>Ordenador personal:</strong> Ordenador de sobremesa que
+                        incluye unidad central, teclado, pantalla y una o más unidades de
+                        disco y que puede funcionar sin estar conectado a una red informática.
+                    </li>
+                    <li>
+                        <strong>Ordenador portátil:</strong> Ordenador personal de peso y
+                        tamaño tan reducidos que se puede llevar cómodamente de un lado
+                        a otro, como si fuera un maletín; una batería incorporada le
+                        permite cierta autonomía de funcionamiento.
+                    </li>
+                </ul>
+
+                <p class="translation__synonyms">
+                    Sinónimos: <strong>Computador Procesadora Computadora</strong>
+                </p>
+            </section>
+
+            <footer class="main__footer">
+                Todos los derechos reservados a Víctor Robles ©
+            </footer>
+        </main>
+    </div>
+</body>
+</html>
