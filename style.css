@@ -149,3 +149,13 @@ body {
     height: 1px;
     background-color: #ececec;
 }
+
+.translation__list {
+    margin-top: 56px;
+    padding-left: 28px;
+    line-height: 1.55;
+}
+
+.translation__list li + li {
+    margin-top: 36px;
+}
