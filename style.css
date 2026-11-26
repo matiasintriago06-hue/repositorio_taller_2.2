@@ -57,3 +57,13 @@ body {
     flex: 1;
     min-width: 0;
 }
+
+.search__box input,
+.search__box button,
+.search__language select {
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-weight: bold;
+}
