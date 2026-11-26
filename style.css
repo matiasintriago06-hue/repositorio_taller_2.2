@@ -84,3 +84,16 @@ body {
     width: 48px;
     border-radius: 0 12px 12px 0;
 }
+
+.search__language {
+    position: relative;
+    width: 145px;
+}
+
+.search__language select {
+    width: 100%;
+    height: 100%;
+    padding: 0 36px 0 18px;
+    border-radius: 12px;
+    appearance: none;
+}
