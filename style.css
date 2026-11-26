@@ -79,3 +79,8 @@ body {
     color: #333;
     opacity: 1;
 }
+
+.search__box button {
+    width: 48px;
+    border-radius: 0 12px 12px 0;
+}
