@@ -130,3 +130,22 @@ body {
     color: white;
     font-size: 1.2rem;
 }
+
+.main__translation {
+    margin-top: 42px;
+}
+
+.translation__title {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 1.4rem;
+}
+
+.translation__title::before,
+.translation__title::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: #ececec;
+}
