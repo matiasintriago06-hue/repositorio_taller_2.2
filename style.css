@@ -20,3 +20,8 @@ body {
     justify-content: center;
     padding: 14px 20px 30px;
 }
+
+.layout__main {
+    width: 100%;
+    max-width: 40rem;
+}
