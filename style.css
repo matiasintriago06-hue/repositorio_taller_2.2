@@ -119,3 +119,14 @@ body {
     font-size: 3rem;
     font-weight: 900;
 }
+
+.word__play {
+    flex-shrink: 0;
+    width: 67px;
+    height: 67px;
+    border: 0;
+    border-radius: 50%;
+    background-color: #46a5df;
+    color: white;
+    font-size: 1.2rem;
+}
