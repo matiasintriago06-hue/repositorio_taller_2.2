@@ -8,3 +8,9 @@
 html {
     font-size: 15px;
 }
+
+body {
+    font-family: Arial, sans-serif;
+    color: #252525;
+    background-color: white;
+}
