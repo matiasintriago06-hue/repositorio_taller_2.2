@@ -14,3 +14,9 @@ body {
     color: #252525;
     background-color: white;
 }
+
+.layout {
+    display: flex;
+    justify-content: center;
+    padding: 14px 20px 30px;
+}
