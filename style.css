@@ -44,3 +44,10 @@ body {
     gap: 14px;
     margin-top: 38px;
 }
+
+.search__box,
+.search__language {
+    height: 48px;
+    background-color: #f2f2f2;
+    border-radius: 12px;
+}
